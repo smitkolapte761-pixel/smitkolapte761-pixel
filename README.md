@@ -26,12 +26,12 @@
 ### ⭐ Featured Projects
 | Repository | Highlights | Stack |
 |---|---|---|
-| **[SwarmNet-Evo](https://github.com/smitkolapte761-pixel/-swarmnet-evo)** | 7-layer SDN mesh, ACO/PSO/GA + Dueling/Double DQN + Ensemble LSTM (MC-Dropout, 0.008 ECE), 96.0% PDR vs 82.3% OLSR, 48/48 tests | Python, PyTorch, scikit-learn, Docker |
+| **[SwarmNet-Evo](https://github.com/smitkolapte761-pixel/swarmnet-evo)** | 7-layer SDN mesh, ACO/PSO/GA + Dueling/Double DQN + Ensemble LSTM (MC-Dropout, 0.008 ECE), 96.0% PDR vs 82.3% OLSR, 48/48 tests | Python, PyTorch, scikit-learn, Docker |
 | **[Meta Agent System](https://github.com/smitkolapte761-pixel/meta-agent)** | 6-system multi-agent framework (17+ agents, Gemini 2.5 Flash), PBKDF2 vault, OWASP 20+ vuln scanner, CLI/Telegram/Web UI | Python, Agentic AI, Gemini, OWASP |
 | **[SentinelAI](https://github.com/smitkolapte761-pixel/sentinel-ai)** | Self-healing AIOps platform: Z-score anomaly detection, PyTorch CNN-LSTM (99.90% synthetic test acc vs 48.77% AdaBoost), remediation workflows | Python, PyTorch, CNN-LSTM, AIOps |
 | **[PauseGraph v1.0](https://github.com/smitkolapte761-pixel/pausegraph)** | OfEd Final Project: FastAPI + React/TS + `faster-whisper` vocal-hesitation & causal-skip X-ray (SVG Causal DAG, Voice Mirror replay, **17/17 pytest**, **0.8647 Macro-F1** on 30-clip synthetic benchmark) | FastAPI, React, TypeScript, SQLite, Whisper |
 | **[NIDS ML Research](https://github.com/smitkolapte761-pixel/paper1-nids-ml)** | 17 statistical/FFT features added to NSL-KDD (50 total); 97.55% LR acc, 97.03% cross-dataset CICIDS2017-style eval, Kruskal-Wallis `p=0.028` | Python, scikit-learn, SciPy, Streamlit |
-| **[Wireless Modulation (AMC)](https://github.com/smitkolapte761-pixel/-paper2-wireless-ml-)** | 86 IQ features, 11 modulations × 10 SNR levels (-20 to +16 dB), 97.73% at high SNR, reproducible Streamlit demo | Python, scikit-learn, SciPy, Streamlit |
+| **[Wireless Modulation (AMC)](https://github.com/smitkolapte761-pixel/wireless-modulation-ml)** | 86 IQ features, 11 modulations × 10 SNR levels (-20 to +16 dB), 97.73% at high SNR, reproducible Streamlit demo | Python, scikit-learn, SciPy, Streamlit |
 | **[Skin Cancer Detection](https://github.com/smitkolapte761-pixel/Skin-cancer-benign-and-malignant-detection)** | 3,297 Kaggle dermoscopic images, SVM (75.76% acc), Streamlit upload app *(educational demo only)* | Python, OpenCV, scikit-learn, Streamlit |
 | **[NayePankh AI Portal](https://github.com/smitkolapte761-pixel/nayepankh-ai-volunteer-portal)** | Volunteer management web app with integrated Gemini AI chatbot for NGO operations | Flask, SQLite, Gemini AI |
 
