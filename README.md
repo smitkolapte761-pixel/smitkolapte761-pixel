@@ -5,6 +5,7 @@
 **B.E. CSE (AI & ML) · Thakur Shyamnarayan Engineering College (TSEC), University of Mumbai · Batch 2024–2028**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://smitkolapte761-pixel.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-smit--kolapte-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/smit-kolapte/)
 [![OfEd Passport](https://img.shields.io/badge/OfEd%20Passport-170h%20Verified-10b981?style=for-the-badge)](https://ofed.app/u/smitkolapte761)
 [![Email](https://img.shields.io/badge/Email-smitkolapte761%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:smitkolapte761@gmail.com)
 
